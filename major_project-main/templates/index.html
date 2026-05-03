@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Performance Prediction</title>
+    <link rel="stylesheet" href="{{ url_for('static', file_name='css/style.css', filename='css/style.css') }}">
+</head>
+<body>
+    <div class="glass-container landing-container">
+        <h1 class="title">Unlock Your Potential</h1>
+        <p class="subtitle">An advanced machine learning model to estimate student Math examination performance based on environmental and educational factors.</p>
+        <a href="{{ url_for('predict_datapoint') }}" class="btn-primary">Try The Model</a>
+    </div>
+</body>
+</html>
